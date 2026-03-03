@@ -1,0 +1,30 @@
+# Credentials — NEVER commit these
+config_local.py
+cookies/
+*.json
+
+# Models (large binary files — use Git LFS or share separately)
+models/
+
+# Data
+data/csv_files/
+data/devs_wallets.txt
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp

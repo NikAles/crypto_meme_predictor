@@ -1,0 +1,12 @@
+axiomtradeapi
+twikit
+aiohttp
+pandas
+numpy
+scikit-learn
+xgboost
+catboost
+pytorch-tabnet
+torch
+joblib
+requests
